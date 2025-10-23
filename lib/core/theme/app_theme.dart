@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+
 import '../constants/app_colors.dart';
 
 /// App theme configuration using Material Design 3
@@ -22,8 +23,6 @@ class AppTheme {
         onSecondary: AppColors.onSecondary,
         secondaryContainer: AppColors.secondaryContainer,
         onSecondaryContainer: AppColors.onSecondaryContainer,
-        background: AppColors.background,
-        onBackground: AppColors.onBackground,
         surface: AppColors.surface,
         onSurface: AppColors.onSurface,
         error: AppColors.error,
@@ -35,6 +34,7 @@ class AppTheme {
 
       // AppBar Theme
       appBarTheme: AppBarTheme(
+        backgroundColor: AppColors.primary,
         centerTitle: true,
         elevation: 0,
         titleTextStyle: GoogleFonts.inter(

@@ -23,13 +23,34 @@ class AppStrings {
   static const String delete = 'Delete';
   static const String ok = 'OK';
 
-  // ==================== TODO: Additional Strings ====================
-  // Will be added progressively in future tutorials:
+  // NEW: Tambahkan 'confirm' di Common Actions
+  static const String confirm = 'Confirm';
 
-  // TODO P5: Add navigation strings
-  // static const String tasks = 'Tasks';
-  // static const String dashboard = 'Dashboard';
-  // static const String profile = 'Profile';
+  // NEW: Navigation strings
+  static const String tasks = 'Tasks';
+  static const String dashboard = 'Dashboard';
+  static const String profile = 'Profile';
+
+  // NEW: Task List Screen strings
+  static const String myTasks = 'My Tasks';
+  static const String noTasks = 'No tasks yet';
+  static const String addTask = 'Add Task';
+
+  // NEW: Priority Labels
+  static const String priorityHigh = 'High';
+  static const String priorityMedium = 'Medium';
+  static const String priorityLow = 'Low';
+
+  // NEW: Status Labels
+  static const String statusCompleted = 'Completed';
+  static const String statusPending = 'Pending';
+  static const String statusOverdue = 'Overdue';
+
+  // NEW: Task Actions
+  static const String deleteTask = 'Delete Task';
+  static const String deleteTaskConfirm =
+      'Are you sure you want to delete this task?';
+  static const String taskDeleted = 'Task deleted';
 
   // TODO P5-7: Add task feature strings
   // static const String taskList = 'My Tasks';
