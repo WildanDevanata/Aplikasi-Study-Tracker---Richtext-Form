@@ -117,14 +117,4 @@ Dikembangkan oleh [Wildan Devanata](https://github.com/WildanDevanata)
 
 ---
 
-## 🪪 Lisensi
 
-Project ini bersifat open-source dan dapat digunakan untuk keperluan pembelajaran.
-
-```
-
----
-
-Kamu mau aku bantu **sesuaikan isi README** ini dengan struktur folder project Flutter kamu (biar lebih akurat bagian `Struktur Folder` dan `fitur-fiturnya`)?  
-Kalau iya, kirimkan isi folder `lib/` kamu (cukup list nama-namanya aja).
-```
