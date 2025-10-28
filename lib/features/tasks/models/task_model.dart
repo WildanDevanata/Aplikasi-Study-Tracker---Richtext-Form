@@ -85,3 +85,10 @@ enum TaskStatus {
   pending,
   overdue,
 }
+
+enum TaskCategory {
+  study,
+  assignment,
+  project,
+  personal,
+}

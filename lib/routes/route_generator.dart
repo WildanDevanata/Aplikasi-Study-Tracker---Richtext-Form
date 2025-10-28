@@ -4,6 +4,7 @@ import '../features/auth/screens/splash_screen.dart';
 import '../features/tasks/models/task_model.dart';
 import '../features/tasks/screens/task_detail_screen.dart';
 import '../features/tasks/screens/task_list_screen.dart';
+import '../features/tasks/screens/add_task_screen.dart';
 import 'app_routes.dart';
 
 /// Route generator untuk handle navigation
@@ -30,6 +31,10 @@ class RouteGenerator {
           builder: (_) => TaskDetailScreen(task: task),
         );
 
+      case AppRoutes.addTask: // NEW: tambahkan case ini
+        return MaterialPageRoute(
+          builder: (_) => const AddTaskScreen(),
+        );
       // Routes lain akan ditambahkan di sini sesuai kebutuhan
 
       default:
